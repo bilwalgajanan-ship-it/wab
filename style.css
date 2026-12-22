@@ -5,7 +5,7 @@ body{
 .header-1{
 	/* background-color:rbg(20, 39, 50); */
 	background-color:#EFEBE8;
-	height:80px;
+	height:88px;
 	width:100%;
 }
 .man{
@@ -29,4 +29,19 @@ body{
 	margin:0% 0% 0% 34.7%; 
 	padding:0px 6px 4px 6px; 
 	width:104px;
+}
+.logo{
+	float:left;
+	margin:1.2% 0% 0% 17%;
+}
+.nev{
+	float:left;
+	margin:1% 0% 0% 9%;
+}
+.search{
+	float:right; 
+	background-color:white; 
+	width:100px; 
+	height:20px; 
+	margin:1.4% 17% 0% 0%; 
 }
